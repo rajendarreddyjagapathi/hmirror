@@ -1651,6 +1651,7 @@ fast-redirecting.com
 fastclick.com
 fastclick.com.edgesuite.net
 fastclick.net
+fastertrain.com
 fastly-insights.com
 faultycanvas.com
 fave.co
@@ -2069,6 +2070,7 @@ lifeimpressions.net
 liftdna.com
 ligatus.com
 ligatus.de
+lighteatery.com
 lightspeedcash.com
 lightstep.medium.systems
 lijit.com
